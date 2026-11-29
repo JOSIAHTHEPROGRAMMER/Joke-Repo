@@ -306,3 +306,4 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 [2026-11-23] [Programming] How do you generate a random string? ... Put a Windows user in front of Vim and tell them to exit.
 [2026-11-25] [Programming] I'd tell you a joke about NAT but I would have to translate.
 [2026-11-27] [Programming] ASCII silly question, get a silly ANSI.
+[2026-11-29] [Programming] If Bill Gates had a dime for every time Windows crashed ... Oh wait, he does.
