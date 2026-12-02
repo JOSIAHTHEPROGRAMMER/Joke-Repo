@@ -8,8 +8,8 @@
   
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Daily Joke</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-11-29</text>
-  <text x="20" y="60" class="text">[2026-11-29] [Programming] If Bill Gates had a dime for every time Windows crashed ... Oh</text>
-<text x="20" y="82" class="text">wait, he does.</text>
+  <text x="880" y="28" text-anchor="end" class="date">2026-12-02</text>
+  <text x="20" y="60" class="text">[2026-12-02] [Programming] The generation of random numbers is too important to be left to</text>
+<text x="20" y="82" class="text">chance.</text>
   
 </svg>
