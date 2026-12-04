@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="92">
   <style>
     .bg { fill: #0d1117; }
-    .title { font: 700 16px monospace; fill: #ff9f1a; }
+    .title { font: 700 16px monospace; fill: #ff3f7f; }
     .text { font: 14px monospace; fill: #c9d1d9; }
     .date { font: 12px monospace; fill: #8b949e; }
   </style>
-  <a href="https://www.freemalaysiatoday.com/category/highlight/2026/12/02/nvidia-ceo-says-he-never-gave-secrets-to-suspected-chinese-spy" target="_blank" rel="noopener noreferrer">
+  <a href="http://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/" target="_blank" rel="noopener noreferrer">
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Daily News</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-12-02</text>
-  <text x="20" y="60" class="text">Nvidia CEO says he never gave secrets to suspected Chinese spy</text>
+  <text x="880" y="28" text-anchor="end" class="date">2026-12-04</text>
+  <text x="20" y="60" class="text">‘Dune: Part Three’: First Reactions From the Premiere</text>
   </a>
 </svg>
