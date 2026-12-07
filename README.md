@@ -1,7 +1,5 @@
 # Joke Groq Project
 
-![Automation](https://img.shields.io/badge/automation-unhinged-orange?style=for-the-badge)
-![Commits](https://img.shields.io/badge/commits-mostly_fake-blueviolet?style=for-the-badge)
 ![Truth](https://img.shields.io/badge/truth-optional-black?style=for-the-badge)
 
 Automated daily joke and news generator with AI-powered witty reactions. Updates SVG badges with rotating news categories and programming jokes.
