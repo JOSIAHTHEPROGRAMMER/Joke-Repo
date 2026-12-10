@@ -311,3 +311,4 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 [2026-12-04] [Programming] // This line doesn't actually do anything, but the code stops working when I delete it.
 [2026-12-05] [Programming] Why do programmers prefer using the dark mode? ... Because light attracts bugs.
 [2026-12-08] [Programming] There are only 10 kinds of people in this world: those who know binary and those who don't.
+[2026-12-10] [Programming] "Can I tell you a TCP joke?" "Please tell me a TCP joke." "OK, I'll tell you a TCP joke."

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="92">
   <style>
     .bg { fill: #0d1117; }
-    .title { font: 700 16px monospace; fill: #1dd3b0; }
+    .title { font: 700 16px monospace; fill: #9b5de5; }
     .text { font: 14px monospace; fill: #c9d1d9; }
     .date { font: 12px monospace; fill: #8b949e; }
   </style>
-  <a href="https://nypost.com/2026/12/06/health/the-rare-trait-that-lets-people-get-by-on-4-6-hours-of-sleep/" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.nature.com/articles/s41550-026-03023-0?error=cookies_not_supported&amp;code=ee235796-1699-4f9b-829c-2ca4cabcf395" target="_blank" rel="noopener noreferrer">
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Daily News</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-12-08</text>
-  <text x="20" y="60" class="text">The rare trait that lets people get by on 4-6 hours of sleep — and not be tired</text>
+  <text x="880" y="28" text-anchor="end" class="date">2026-12-10</text>
+  <text x="20" y="60" class="text">Detection of the aromatic molecule benzonitrile towards an accreting prestellar core</text>
   </a>
 </svg>
