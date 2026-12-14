@@ -313,3 +313,4 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 [2026-12-08] [Programming] There are only 10 kinds of people in this world: those who know binary and those who don't.
 [2026-12-10] [Programming] "Can I tell you a TCP joke?" "Please tell me a TCP joke." "OK, I'll tell you a TCP joke."
 [2026-12-12] [Programming] Why are modern programming languages so materialistic? ... Because they are object-oriented.
+[2026-12-14] [Programming] Two SQL tables sit at the bar. A query approaches and asks "Can I join you?"
