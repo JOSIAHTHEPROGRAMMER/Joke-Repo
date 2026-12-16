@@ -8,8 +8,8 @@
   
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Daily Joke</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-12-14</text>
-  <text x="20" y="60" class="text">[2026-12-14] [Programming] Two SQL tables sit at the bar. A query approaches and asks &quot;Can</text>
-<text x="20" y="82" class="text">I join you?&quot;</text>
+  <text x="880" y="28" text-anchor="end" class="date">2026-12-16</text>
+  <text x="20" y="60" class="text">[2026-12-16] [Programming] What do you get if you lock a monkey in a room with a</text>
+<text x="20" y="82" class="text">typewriter for 8 hours? ... A regular expression.</text>
   
 </svg>
