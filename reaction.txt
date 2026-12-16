@@ -1,1 +1,1 @@
-nothing makes debugging legacy code better like a brand new paperweight with a screen
+guess I'll just rewrite my entire architecture because oracle made a bit more money today
