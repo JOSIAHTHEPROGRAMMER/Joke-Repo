@@ -1,1 +1,1 @@
-another production delay because someone didn't read the safety documentation for walking
+not in front of a staging environment at 4 pm on a Friday, that is for sure.
