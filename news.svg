@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="92">
   <style>
     .bg { fill: #0d1117; }
-    .title { font: 700 16px monospace; fill: #1dd3b0; }
+    .title { font: 700 16px monospace; fill: #9b5de5; }
     .text { font: 14px monospace; fill: #c9d1d9; }
     .date { font: 12px monospace; fill: #8b949e; }
   </style>
-  <a href="https://www.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest" target="_blank" rel="noopener noreferrer">
+  <a href="https://mashable.com/science/nasa-james-webb-space-telescope-first-stars" target="_blank" rel="noopener noreferrer">
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Daily News</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-12-23</text>
-  <text x="20" y="60" class="text">Where in the world are people ageing the healthiest?</text>
+  <text x="880" y="28" text-anchor="end" class="date">2026-12-25</text>
+  <text x="20" y="60" class="text">Webb spots possible first-generation stars 100 times the sun&apos;s mass</text>
   </a>
 </svg>
