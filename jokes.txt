@@ -320,3 +320,4 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 [2026-12-21] [Programming] ASCII silly question, get a silly ANSI.
 [2026-12-23] [Programming] Hey baby I wish your name was asynchronous... ... ... so you'd give me a callback.
 [2026-12-25] [Programming] Why are modern programming languages so materialistic? ... Because they are object-oriented.
+[2026-12-27] [Programming] Algorithm: A word used by programmers when they don't want to explain how their code works.
