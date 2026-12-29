@@ -1,14 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="114">
   <style>
     .bg { fill: #0d1117; }
-    .title { font: 700 16px monospace; fill: #ff6b6b; }
+    .title { font: 700 16px monospace; fill: #f5c518; }
     .text { font: 14px monospace; fill: #c9d1d9; }
     .date { font: 12px monospace; fill: #8b949e; }
   </style>
-  <a href="https://dailypost.ng/2026/12/27/epl-aluko-praises-ipswich-town-players-after-brentford-draw/" target="_blank" rel="noopener noreferrer">
+  <a href="https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201" target="_blank" rel="noopener noreferrer">
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Daily News</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-12-27</text>
-  <text x="20" y="60" class="text">EPL: Aluko praises Ipswich Town players after Brentford draw</text>
+  <text x="880" y="28" text-anchor="end" class="date">2026-12-29</text>
+  <text x="20" y="60" class="text">Dev Behind Beloved Puzzle Game Says Rogue Steam Version &apos;Blatantly Exploits My Copyrighted</text>
+<text x="20" y="82" class="text">Material&apos;</text>
   </a>
 </svg>
