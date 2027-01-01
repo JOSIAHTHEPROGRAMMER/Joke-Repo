@@ -323,3 +323,4 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 [2026-12-27] [Programming] Algorithm: A word used by programmers when they don't want to explain how their code works.
 [2026-12-29] [Programming] Hey, wanna hear a joke? ... Parsing HTML with regex.
 [2026-12-31] [Programming] Hey Girl, Roses are #ff0000, Violets are #0000ff, I use hex codes, But I'd use RGB for you.
+[2027-01-01] [Programming] Why did the programmer quit his job? ... Because he didn't get arrays.

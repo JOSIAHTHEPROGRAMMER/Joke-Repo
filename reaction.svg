@@ -8,7 +8,7 @@
   
   <rect width="100%" height="100%" rx="8" class="bg"/>
   <text x="20" y="28" class="title">Dev Reaction</text>
-  <text x="880" y="28" text-anchor="end" class="date">2026-12-31</text>
-  <text x="20" y="60" class="text">oh cool, another zero-day for my backlog, i was worried i might sleep this month.</text>
+  <text x="880" y="28" text-anchor="end" class="date">2027-01-01</text>
+  <text x="20" y="60" class="text">great another local portal i get to maintain for free on weekends</text>
   
 </svg>
